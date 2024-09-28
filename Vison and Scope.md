@@ -5,7 +5,7 @@ Revision Date: 1 Sep 2024
 # Problem Statement
 ## Background
 
-In the world where mystic arts have captivated humanity for hundreds of years, there are still a bunch of enthusiasts in Thailand who still believe in spells and rituals [[1]](#bookmark=id.ps030z9qwvn9). Since there are many spells that have various effects, practitioners have started to use the internet to share these spells. However, they are often shared in small blogs [[2]](#bookmark=id.28yvpsieaod) which usually don’t have a review section that people could look at and see whether it actually worked or not. Furthermore, these small distributed blogs make it difficult to find the spells you need as you would have to go through thousands of them.
+In the world where mystic arts have captivated humanity for hundreds of years, there are still a bunch of enthusiasts in Thailand who still believe in spells and rituals [[1]](#references). Since there are many spells that have various effects, practitioners have started to use the internet to share these spells. However, they are often shared in small blogs [[2]](#references) which usually don’t have a review section that people could look at and see whether it actually worked or not. Furthermore, these small distributed blogs make it difficult to find the spells you need as you would have to go through thousands of them.
 
 ## Stakeholders and Their Needs
 Stakeholder|Major Interests|Value|

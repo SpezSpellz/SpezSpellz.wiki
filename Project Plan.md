@@ -3,7 +3,7 @@ Created: 28 Sep 2024
 
 ## Statement of Work
 The project will produce a web application for sharing rituals and spells that satisfies 
-the requirements as specified in [Requirements](../Requirements).  
+the requirements as specified in [Requirements](./Requirements).  
 The application will be written in Python and runnable on Windows, Linux, or MacOS hosts containing the required dependencies.  
 
 ## Development Process
@@ -11,7 +11,7 @@ Development will use an iterative process with as many iterations as needed.
 Each iteration has a length of 7 days, on Monday to Sunday every week.  
 
 ## Project Documents
-Project documents and technical documents are stored in the project [wiki](../Home) on Github.  
+Project documents and technical documents are stored in the project [wiki](./) on Github.  
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository.  
 Github issue tracker is used to record defects and other issues.  
 
@@ -29,7 +29,7 @@ Each iteration starts on Monday and ends on Sunday.
   - For each iteration a new branch is created from `main` and work is committed to that branch. 
   - At the end of the iteration, after the work is tested a Pull Request is opened to initiate a final review.  
   - When the work is satisfactory, the branch is merge into `main` and the Pull Request is closed. 
-- Defects and other issues are recorded in a Github [Issue Tracker](../../issues).
+- Defects and other issues are recorded in a Github [Issue Tracker](../issues).
 
 ## Technology and Tools
 
