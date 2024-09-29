@@ -46,14 +46,35 @@ Each iteration starts on Monday and ends on Sunday.
 
 |   Week    | Major Work and Features |
 |:---------:|-------------------------|
-|     1     | Lorem ipsum dolor sit amet, consectetur adipiscing elit, |
-|           | sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. |
-|           | Ut enim ad minim veniam, |
-|           | quis nostrud exercitation ullamco laboris |
+|     1     | Design database schema for storing spells. |
+|           | Design UI for list of all spells. |
+|           | List of all spells page. |
+|           | Spell details page. |
+|     2     | Design login/register page. |
+|           | Login/register page. |
+|           | Profile page. |
+|           | View history of spell visited, bookmarks, and uploaded spells for a user. |
+|     3     | Add reviews for each spell. |
+|           | Add comments for those reviews and the spell itself. |
+|           | Add tags and categories, allow upvoting and downvoting a tag/category for a spell. |
+|     4     | Add searching via keywords with tags and categories filter and sorting via rating or views. |
+|           | Add notification system. |
+|           | Notification will be received when someone leave a review or comment on your spell. |
+|     5     | Finalizing the project, finding and fixing bugs, adding additional QOL features. |
 
 ### Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     | nisi ut aliquip ex ea commodo consequat. |
-|           | uis aute irure dolor in reprehenderit |
+|     1     | Can upload spell |
+|           | Can view spell |
+|           | Can view all spells uploaded |
+|     2     | Can login/register. |
+|           | Can view created spell in profile page. |
+|           | Can view spell history in profile page. |
+|           | Can view bookmarks in profile page. |
+|     3     | Can leave a review for a spell. |
+|           | Can leave a comment for a spell and review. |
+|           | Can give the assigned tags and categories a rating. |
+|     4     | Can search via keywords, filter via tags and categories, and sort via rating or views. |
+|           | Notification received when someone comment or leave a review on your spell/review. |
