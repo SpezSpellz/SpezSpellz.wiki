@@ -19,6 +19,8 @@ Github issue tracker is used to record defects and other issues.
 Each iteration starts on Monday and ends on Sunday. 
 
 - At the start of each iteration, the Vision, Project Plan, and Requirements are reviewed and may be updated.  
+- Online meeting may be conducted online via Discord daily and at the start and end of each iteration.  
+- Communication between team members are done via the Discord application.  
 - A goal for the iteration and at least 1 milestone are defined and written in the Iteration Plan.  
 - Major work for the iteration is defined and recorded in the Iteration Plan.  
 - The application design is reviewed and revised (if needed) for new features to be added. 
