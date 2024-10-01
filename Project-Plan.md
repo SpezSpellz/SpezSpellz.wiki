@@ -10,11 +10,6 @@ The application will be written in Python and runnable on Windows, Linux, or Mac
 Development will use an iterative process with as many iterations as needed.  
 Each iteration has a length of 7 days, on Monday to Sunday every week.  
 
-## Project Documents
-Project documents and technical documents are stored in the project [wiki](./) on Github.  
-Tasks and other work for each iteration are recorded in a Github Project attached to the repository.  
-Github issue tracker is used to record defects and other issues.  
-
 ## Workflow
 Each iteration starts on Monday and ends on Sunday. 
 
