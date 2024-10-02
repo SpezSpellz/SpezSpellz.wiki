@@ -38,6 +38,9 @@ Each iteration starts on Monday and ends on Sunday.
 - Neovim, VSCode, or PyCharm for coding and running tests.
 - Discord app for discussion, online meeting, and daily scrum.
 
+## Coding Guidelines
+
+- Use snake_case for naming conventions
 
 ## Timeline
 
