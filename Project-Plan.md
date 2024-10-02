@@ -41,7 +41,7 @@ Each iteration starts on Monday and ends on Sunday.
 ## Coding Guidelines
 
 - Use snake_case for naming conventions.
-- Use camelCase for class names.
+- Use TitleCase for class names.
 - Choose meaningful names for variables to make it easy to understand and to minimize unnecessary docstrings and comments.
 - Focus on the code readability.
 - 2 empty lines after class, 1 empty line after function.
