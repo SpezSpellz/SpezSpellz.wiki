@@ -41,6 +41,7 @@ Each iteration starts on Monday and ends on Sunday.
 ## Coding Guidelines
 
 - Use snake_case for naming conventions
+- Choose meaningful names for variables to make it easy to understand and to minimize unnecessary docstrings and comments
 
 ## Timeline
 
