@@ -40,10 +40,14 @@ Each iteration starts on Monday and ends on Sunday.
 
 ## Coding Guidelines
 
-- Use snake_case for naming conventions
-- Choose meaningful names for variables to make it easy to understand and to minimize unnecessary docstrings and comments
-- Focus on the code readability
-- 2 empty lines after class, 1 empty line after function
+- Use snake_case for naming conventions.
+- Use camelCase for class names.
+- Choose meaningful names for variables to make it easy to understand and to minimize unnecessary docstrings and comments.
+- Focus on the code readability.
+- 2 empty lines after class, 1 empty line after function.
+- Use PEP8 for coding style.
+- Use python docstrings to document the class and functions, only use # comment for something more specific that requires clarification.
+- Commit messages must start with a capital letter and is in imperative mood and present tense. For example: "Add user data to README.md"
 
 ## Timeline
 
