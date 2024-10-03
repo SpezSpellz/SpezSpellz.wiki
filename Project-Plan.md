@@ -45,9 +45,26 @@ Each iteration starts on Monday and ends on Sunday.
 - Choose meaningful names for variables to make it easy to understand and to minimize unnecessary docstrings and comments.
 - Focus on the code readability.
 - 2 empty lines after class, 1 empty line after function.
-- Use PEP8 for coding style.
+- Use PEP8 for coding style (with an exception below).
 - Use python docstrings to document the class and functions, only use # comment for something more specific that requires clarification.
 - Commit messages must start with a capital letter, is in imperative mood and present tense. For example: "Add user data to README.md"
+
+### Exception to PEP8 coding style
+For long string calls PEP8 wanted this:  
+```py
+foo = long_function_name(var_one, var_two,
+                         var_three, var_four)
+```
+However, this impacts readability as well as requiring a lot of spaces so we do this instead:  
+lining up `)` with the same indentation as start of the statement:  
+```py
+foo = long_function_name(
+    var_one,
+    var_two,
+    var_three,
+    var_four
+)
+```
 
 ## Timeline
 
