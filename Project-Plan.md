@@ -44,7 +44,7 @@ Each iteration starts on Monday and ends on Sunday.
 - Use TitleCase for class names.
 - Choose meaningful names for variables to make it easy to understand and to minimize unnecessary docstrings and comments.
 - Focus on the code readability.
-- 2 empty lines after class, 1 empty line after function.
+- 2 empty lines after class and function.
 - Use PEP8 for coding style (with an exception below).
 - Use python docstrings to document the class and functions, only use # comment for something more specific that requires clarification.
 - Commit messages must start with a capital letter, is in imperative mood and present tense. For example: "Add user data to README.md"
