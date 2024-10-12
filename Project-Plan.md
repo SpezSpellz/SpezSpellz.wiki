@@ -81,9 +81,11 @@ foo = long_function_name(
 |     3     | Add reviews for each spell. |
 |           | Add comments for those reviews and the spell itself. |
 |           | Add tags and categories, allow upvoting and downvoting a tag/category for a spell. |
+|           | Add profile picture. |
 |     4     | Add searching via keywords with tags and categories filter and sorting via rating or views. |
 |           | Add notification system. |
 |           | Notification will be received when someone leave a review or comment on your spell. |
+|           | Implement viewing other people profiles. |
 |     5     | Finalizing the project, finding and fixing bugs, adding additional QOL features. |
 
 ### Milestones
@@ -99,6 +101,8 @@ foo = long_function_name(
 |           | Can view bookmarks in profile page. |
 |     3     | Can leave a review for a spell. |
 |           | Can leave a comment for a spell and review. |
-|           | Can give the assigned tags and categories a rating. |
+|           | Can give the assigned tags and categories a rating. 
+|           | Can see profile pictures. |
 |     4     | Can search via keywords, filter via tags and categories, and sort via rating or views. |
 |           | Notification received when someone comment or leave a review on your spell/review. |
+|           | Can see other people profiles, or see it as private. |
