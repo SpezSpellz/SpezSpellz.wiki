@@ -5,4 +5,6 @@
 ![Iteration 2 Domain Model](https://github.com/user-attachments/assets/06e0e49b-8df4-427a-aed7-6ee2404f76b3)
 
 ## Iteration3
-![Iteration 3 Domain Model](https://github.com/user-attachments/assets/e2896888-a0c3-480f-8659-18226d441f17)
+![Iteration 3 Domain Model](https://github.com/user-attachments/assets/0238bdc4-b6f9-4d0c-bd37-53e71313589f)
+
+
