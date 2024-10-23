@@ -4,4 +4,11 @@
 
 ![Class Diagram Iteration1](https://github.com/user-attachments/assets/bc85eace-650e-42e4-acf7-7be0a4c4a9bd)
 
+## Iteration2
+
+add private attribute to UserInfo <br>
+add summary method to Spell <br>
+add UserSettingPage
+
+![Class Diagram Iteration2](https://github.com/user-attachments/assets/9c7b03c7-05b5-425e-a8c4-c578d5852e6d)
 
