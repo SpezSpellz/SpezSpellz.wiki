@@ -12,3 +12,11 @@ add UserSettingPage
 
 ![Class Diagram Iteration2](https://github.com/user-attachments/assets/9c7b03c7-05b5-425e-a8c4-c578d5852e6d)
 
+## Iteration3
+
+add rate abstractclass <br>
+add a bunch of new views <br>
+change some rpc method parameters to be more abstract
+
+![Class Diagram Iteration3](https://github.com/user-attachments/assets/f7e45467-c302-40a3-a919-a49af03bbc03)
+
