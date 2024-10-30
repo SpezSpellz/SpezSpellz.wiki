@@ -18,5 +18,5 @@ add rate abstractclass <br>
 add a bunch of new views <br>
 change some rpc method parameters to be more abstract
 
-![Class Diagram Iteration3](https://github.com/user-attachments/assets/f7e45467-c302-40a3-a919-a49af03bbc03)
+![Class Diagram Iteration3](https://github.com/user-attachments/assets/8e4ca3ca-201b-4cef-bebc-58281f47aabe)
 
