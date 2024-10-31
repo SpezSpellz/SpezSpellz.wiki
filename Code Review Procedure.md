@@ -27,10 +27,10 @@ Before starting the code review, make sure you have:
 3. Basic linting - we will run all the linters by using python lint.py
 4. Run code coverage tool to find test coverage.
 5. Code Analysis - Walk through the code and perform a thorough analysis of each file or module. Look for:
-    	- Proper indentation, spacing, and naming conventions.
-    	- Correct usage of Django's built-in models, views, templates, and other components.
-    	- Appropriate error handling mechanisms.
-    	- Code organization and modularity.
+    - Proper indentation, spacing, and naming conventions.
+    - Correct usage of Django's built-in models, views, templates, and other components.
+    - Appropriate error handling mechanisms.
+    - Code organization and modularity.
 	- Code smells as described in https://refactoring.guru/refactoring/smells 
 	- Inappropriate identifier names such as “gay” “shit” “ass” and names that do not describe the function, variable, classes, etc.
 	- Unnamed magic numbers
@@ -38,17 +38,17 @@ Before starting the code review, make sure you have:
 thoroughly to ensure that:
 	- The user cannot trigger an error or crash the application in any way thorough web request
 	- The user cannot execute arbitrary code on the server running this application.
-    	- All routes are correctly handled.
-    	- Views return the correct data and no duplicated data.
-    	- Templates render correctly.
+    - All routes are correctly handled.
+    - Views return the correct data and no duplicated data.
+    - Templates render correctly.
 7. Performance Optimization: Look for opportunities to optimize performance, such as:
-    	- Using caching mechanisms.
-    	- Optimizing database queries.
+    - Using caching mechanisms.
+    - Optimizing database queries.
 	- Reducing number of requests.
 8. Security Review: Check for potential security vulnerabilities, including:
-        	- Cross-site scripting (XSS) vulnerabilities.
+    - Cross-site scripting (XSS) vulnerabilities.
 	- Remote code execution (RCE) vulnerabilities.
-    	- Authentication and authorization mechanisms.
+    - Authentication and authorization mechanisms.
 	- Possible denial of service attacks.
 
 ## Code Standards
