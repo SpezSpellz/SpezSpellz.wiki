@@ -20,3 +20,8 @@ change some rpc method parameters to be more abstract
 
 ![Class Diagram Iteration3](https://github.com/user-attachments/assets/8e4ca3ca-201b-4cef-bebc-58281f47aabe)
 
+## Iteration4
+
+![Class Diagram Iteration4](https://github.com/user-attachments/assets/e8e6b8af-6cde-49c1-a1ba-a835c4bed46e)
+
+
