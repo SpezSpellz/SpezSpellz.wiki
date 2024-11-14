@@ -22,6 +22,7 @@ change some rpc method parameters to be more abstract
 
 ## Iteration4
 
+Divide into separate level: Model, function, view
 ![Class Diagram Iteration4](https://github.com/user-attachments/assets/e8e6b8af-6cde-49c1-a1ba-a835c4bed46e)
 
 
