@@ -69,6 +69,26 @@ if avg_star is None:
 return round(avg_star * .5 + .5, 2)
 ```
 
+***Get average success rate of a post***
+```py
+rate_count = post.ratesuccess_set.all().count()
+return ((post.ratesuccess_set.filter(
+    positive=True,
+).count()/rate_count) if rate_count != 0 else 1) * 100
+```
+
+**Get tags of a post sorted descending by their rating**
+```py
+return post.hastag_set.order_by("-rating")
+```
+
+**Get all post bookmarks of a user where the post have at least 1 timed notification**
+```py
+return user.bookmark_set.filter(
+    spell__spellnotification__isnull=False
+).distinct().all()
+```
+
 ## Database and application implementation
 
 For this platform, we will use Django which abstracts database schema by using "Models", this abstraction allows you to connect to many types of databases.  
