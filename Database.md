@@ -74,9 +74,12 @@ SpellNotification.objects.create(
 Attachment.objects.create(spell=spell, file=attach)
 ```
 
-***Delete a post***
+***Delete a post/anything***
 ```py
 spell.delete()
+```
+```py
+that_object.delete()
 ```
 
 ***Get rating of a category of a post***
