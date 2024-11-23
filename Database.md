@@ -56,6 +56,32 @@ one another's experiences.
 
 ### Queries
 
+***Upload a post***
+```py
+Spell.objects.create(
+                creator=request.user,
+                title=title,
+                data=request.POST.get("data", ""),
+                category=category,
+                thumbnail=thumbnail
+            )
+Has.objects.create(tag=tag, spell=spell)
+SpellNotification.objects.create(
+                    message=request.POST.get(f"notimsg{i}"),
+                    period=request.POST.get(f"notiev{i}"),
+                    datetime=request.POST.get(f"notidate{i}")
+                )
+Attachment.objects.create(spell=spell, file=attach)
+```
+
+***Delete a post/anything***
+```py
+spell.delete()
+```
+```py
+that_object.delete()
+```
+
 ***Get rating of a category of a post***
 ```py
 return post.ratecategory_set.filter(positive=True).count() - post.ratecategory_set.filter(positive=False).count()
