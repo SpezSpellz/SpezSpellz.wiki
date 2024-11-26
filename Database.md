@@ -115,6 +115,31 @@ return user.bookmark_set.filter(
 ).distinct().all()
 ```
 
+**Sort the posts by recent first**
+```py
+return spells.order_by("-id")
+```
+
+**Sort the posts by most comments**
+```py
+return spells.annotate(
+            comment_count=Count('spellcomment')
+        ).order_by('-comment_count')
+```
+
+**Sort the posts by most views**
+```py
+return spells.annotate(
+            view_count=Count('spellhistoryentry')
+        ).order_by('-view_count')
+```
+
+**Sort the posts by rating**
+```py
+return spells.annotate(
+            average_rating=Avg('review__star')
+        ).order_by('-average_rating')
+```
 ## Database and application implementation
 
 For this platform, we will use Django which abstracts database schema by using "Models", this abstraction allows you to connect to many types of databases.  
