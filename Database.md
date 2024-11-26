@@ -140,6 +140,11 @@ return spells.annotate(
             average_rating=Avg('review__star')
         ).order_by('-average_rating')
 ```
+
+**Sort the posts by category**
+```py
+return spells.filter(category__pk=selected_category)
+```
 ## Database and application implementation
 
 For this platform, we will use Django which abstracts database schema by using "Models", this abstraction allows you to connect to many types of databases.  
