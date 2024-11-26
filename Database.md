@@ -65,7 +65,7 @@ Spell.objects.create(
                 category=category,
                 thumbnail=thumbnail
             )
-Has.objects.create(tag=tag, spell=spell)
+HasTag.objects.create(tag=tag, spell=spell)
 SpellNotification.objects.create(
                     message=request.POST.get(f"notimsg{i}"),
                     period=request.POST.get(f"notiev{i}"),
