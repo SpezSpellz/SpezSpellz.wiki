@@ -28,6 +28,8 @@ Divide the diagram into separate level: Model, function, view
 
 ## Iteratioin 5
 
+Add TagRequest, CustomLoginAdapter and Real time communication between client and server.
+
 ![Class Diagram Iteration5](https://github.com/user-attachments/assets/1c6bd77c-956a-4f72-bf99-5f5c89b523d7)
 
 
